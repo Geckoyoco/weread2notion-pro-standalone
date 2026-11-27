@@ -107,9 +107,7 @@ class WeReadApi:
         if not isinstance(result, Mapping):
             raise WeReadGatewayError(f"微信读书 Gateway 返回了无效数据: {api_name}")
 
-        upgrade_info = result.get("upgrade_info")
-        if upgrade_info:
-            raise WeReadGatewayError(f"微信读书 skill 需要升级: {upgrade_info}")
+        # Upgrade notices can accompany successful business responses.
         errcode = _to_number(result.get("errcode"), 0)
         if errcode != 0:
             message = result.get("errmsg") or result.get("message") or "未知错误"
