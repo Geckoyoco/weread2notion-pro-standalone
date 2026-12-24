@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 839 186" preserveAspectRatio="xMinYMin meet" style="display:block;max-width:100%;height:auto" role="img" data-summary="2026：48小时41分钟  ·  阅读 41 天  ·  最长连续 17 天" aria-label="微信读书 · 2026">
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 839 186" preserveAspectRatio="xMinYMin meet" style="display:block;max-width:100%;height:auto" role="img" data-summary="2026：49小时2分钟  ·  阅读 42 天  ·  最长连续 17 天" aria-label="微信读书 · 2026">
 <rect width="100%" height="100%" rx="8" fill="#FFFFFF"/>
 <style>
 .label{font:500 11px "PingFang SC","Microsoft YaHei",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
 .summary{font:600 10px "PingFang SC","Microsoft YaHei",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
 </style>
-<text class="summary" x="0" y="14" fill="#24292F">2026：48小时41分钟  ·  阅读 41 天  ·  最长连续 17 天</text>
+<text class="summary" x="0" y="14" fill="#24292F">2026：49小时2分钟  ·  阅读 42 天  ·  最长连续 17 天</text>
 <text class="label" x="34" y="44" fill="#24292F">1月</text>
 <text class="label" x="109" y="44" fill="#24292F">2月</text>
 <text class="label" x="169" y="44" fill="#24292F">3月</text>
@@ -1032,17 +1032,17 @@
 <rect x="754" y="112" width="12" height="12" rx="2" fill="#69C16E" data-date="2026-12-03" data-seconds="785">
 <title>2026-12-03：13 分钟</title>
 </rect>
-<rect x="754" y="127" width="12" height="12" rx="2" fill="#EBEDF0" data-date="2026-12-04" data-seconds="0">
-<title>2026-12-04：0 秒</title>
+<rect x="754" y="127" width="12" height="12" rx="2" fill="#69C16E" data-date="2026-12-04" data-seconds="915">
+<title>2026-12-04：15 分钟</title>
 </rect>
-<rect x="754" y="142" width="12" height="12" rx="2" fill="#EBEDF0" data-date="2026-12-05" data-seconds="0">
-<title>2026-12-05：0 秒</title>
+<rect x="754" y="142" width="12" height="12" rx="2" fill="#ACE7AE" data-date="2026-12-05" data-seconds="14">
+<title>2026-12-05：14 秒</title>
 </rect>
 <rect x="769" y="52" width="12" height="12" rx="2" fill="#ACE7AE" data-date="2026-12-06" data-seconds="552">
 <title>2026-12-06：9 分钟</title>
 </rect>
-<rect x="769" y="67" width="12" height="12" rx="2" fill="#ACE7AE" data-date="2026-12-07" data-seconds="548">
-<title>2026-12-07：9 分钟</title>
+<rect x="769" y="67" width="12" height="12" rx="2" fill="#69C16E" data-date="2026-12-07" data-seconds="869">
+<title>2026-12-07：14 分钟</title>
 </rect>
 <rect x="769" y="82" width="12" height="12" rx="2" fill="#EBEDF0" data-date="2026-12-08" data-seconds="0">
 <title>2026-12-08：0 秒</title>
@@ -1086,14 +1086,14 @@
 <rect x="799" y="67" width="12" height="12" rx="2" fill="#EBEDF0" data-date="2026-12-21" data-seconds="0">
 <title>2026-12-21：0 秒</title>
 </rect>
-<rect x="799" y="82" width="12" height="12" rx="2" fill="#EBEDF0" data-date="2026-12-22" data-seconds="0">
-<title>2026-12-22：0 秒</title>
+<rect x="799" y="82" width="12" height="12" rx="2" fill="#ACE7AE" data-date="2026-12-22" data-seconds="7">
+<title>2026-12-22：7 秒</title>
 </rect>
 <rect x="799" y="97" width="12" height="12" rx="2" fill="#EBEDF0" data-date="2026-12-23" data-seconds="0">
 <title>2026-12-23：0 秒</title>
 </rect>
-<rect x="799" y="112" width="12" height="12" rx="2" fill="#EBEDF0" data-date="2026-12-24" data-seconds="0">
-<title>2026-12-24：0 秒</title>
+<rect x="799" y="112" width="12" height="12" rx="2" fill="#ACE7AE" data-date="2026-12-24" data-seconds="25">
+<title>2026-12-24：25 秒</title>
 </rect>
 <rect x="799" y="127" width="12" height="12" rx="2" fill="#EBEDF0" data-date="2026-12-25" data-seconds="0">
 <title>2026-12-25：0 秒</title>
